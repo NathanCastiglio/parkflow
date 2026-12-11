@@ -9,8 +9,8 @@
     "check": "node --check server.js"
   },
   "keywords": ["api", "estacionamento", "express", "sequelize"],
-  "author": "",
-  "license": "ISC",
+  "author": "Nathan Castiglio",
+  "license": "MIT",
   "type": "commonjs",
   "dependencies": {
     "bcrypt": "^6.0.0",
